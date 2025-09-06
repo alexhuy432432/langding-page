@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Landing page 1</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!--sidebar-->
+    <div
+      class="sidebar animated-left"
+      id="mysidebar"
+      style="min-width: 300px; z-index: 2; width: 40%; display: none"
+    >
+      <a class="sidebar-item buttom" onclick="close_sidebar()">close menu</a>
+      <a href="#food" class="sidebar-item button" onclick="close_sidebar()"
+        >Food</a
+      >
+      <a href="#about" class="sidebar-item button" onclick="close_sidebar()"
+        >About</a
+      >
+    </div>
+    <!-- page header -->
+    <div class="header">
+      <div class="white w-large" style="max-width: 1200px; margin: auto">
+        <div class="button padding-16">
+          <i class="fa-solid fa-bars" onclick="open_sidebar()"></i>
+        </div>
+        <div class="center padding-16">My Food</div>
+        <div class="right padding-16">Mail</div>
+      </div>
+    </div>
+
+    <!-- page content -->
+    <div
+      class="main content padding"
+      style="max-width: 1200px; margin-top: 100px"
+    >
+      <!-- Fist line Photo -->
+      <div class="row" id="food">
+        <div class="food-1">
+          <img src="/img/sandwich.jpg" alt="sandwich" class="row-img" />
+          <p class="row-title">The Perfect Sandwich, A Real NYC Classic</p>
+          <p class="row-desc">
+            Just some random text, lorem ipsum text praesent tincidunt ipsum
+            lipsum.
+          </p>
+        </div>
+        <div class="food-2">
+          <img src="/img/steak.jpg" alt="steak" class="row-img" />
+          <p class="row-title">Let Me Tell You About This Steak</p>
+          <p class="row-desc">
+            Once again, some random text to lorem lorem lorem lorem ipsum text
+            praesent tincidunt ipsum lipsum.
+          </p>
+        </div>
+        <div class="food-3">
+          <img src="/img/cherries.jpg" alt="cherries" class="row-img" />
+          <p class="row-title">Cherries, interrupted</p>
+          <p class="row-desc">
+            Lorem ipsum text praesent tincidunt ipsum lipsum. What else?
+          </p>
+        </div>
+        <div class="food-4">
+          <img src="/img/wine.jpg" alt="sandwich" class="row-img" />
+          <p class="row-title">Once Again, Robust Wine and Vegetable Pasta</p>
+          <p class="row-desc">
+            Lorem ipsum text praesent tincidunt ipsum lipsum.
+          </p>
+        </div>
+      </div>
+      <!-- Second line Photo -->
+      <div class="row">
+        <div class="food-5">
+          <img src="/img/popsicle.jpg" alt="popsicle" class="row-img" />
+          <p class="row-title">All I Need Is a Popsicle</p>
+          <p class="row-desc">
+            Lorem ipsum text praesent tincidunt ipsum lipsum.
+          </p>
+        </div>
+        <div class="food-6">
+          <img src="/img/salmon.jpg" alt="salmon" class="row-img" />
+          <p class="row-title">Salmon For Your Skin</p>
+          <p class="row-desc">
+            Once again, some random text to lorem lorem lorem lorem ipsum text
+            praesent tincidunt ipsum lipsum.
+          </p>
+        </div>
+        <div class="food-7">
+          <img src="/img/sandwich-2.jpg" alt="sandwich-2" class="row-img" />
+          <p class="row-title">The Perfect Sandwich, A Real Classic</p>
+          <p class="row-desc">
+            Just some random text, lorem ipsum text praesent tincidunt ipsum
+            lipsum.
+          </p>
+        </div>
+        <div class="food-8">
+          <img src="/img/croissant.jpg" alt="croissant.jpg" class="row-img" />
+          <p class="row-title">Le French</p>
+          <p class="row-desc">
+            Lorem lorem lorem lorem ipsum text praesent tincidunt ipsum lipsum.
+          </p>
+        </div>
+      </div>
+      <!-- Pagination -->
+      <div class="pagination">
+        <div class="bar">
+          <a href="#" class="bar-item">
+            <i class="fa-solid fa-arrow-left"></i>
+          </a>
+          <a href="#" class="bar-item active">1</a>
+          <a href="#" class="bar-item">2</a>
+          <a href="#" class="bar-item">3</a>
+          <a href="#" class="bar-item">4</a>
+          <a href="#" class="bar-item">
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+      <hr id="about" />
+
+      <!-- About section -->
+      <div class="about-container">
+        <h3>About Me, The Food Man</h3>
+        <br />
+        <img
+          src="/img/chef.jpg"
+          alt="chef"
+          style="display: block; margin: auto"
+          width="800"
+          height="530"
+        />
+        <div class="about-content">
+          <h4>I am Who I Am!</h4>
+          <h6>With Passion For Real, Good Food</h6>
+          <p>
+            Just me, myself and I, exploring the universe of unknownment. I have
+            a heart of love and an interest of lorem ipsum and mauris neque quam
+            blog. I want to share my world with you. Praesent tincidunt sed
+            tellus ut rutrum. Sed vitae justo condimentum, porta lectus vitae,
+            ultricies congue gravida diam non fringilla. Praesent tincidunt sed
+            tellus ut rutrum. Sed vitae justo condimentum, porta lectus vitae,
+            ultricies congue gravida diam non fringilla.
+          </p>
+        </div>
+      </div>
+      <hr id="footer" />
+      <!-- Footer section -->
+      <footer style="max-width: 1200px; margin: auto">
+        <div class="col-1">
+          <h3>FOOTER</h3>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Sit,
+            corrupti delectus? Animi, ipsa? Hic, sunt.
+          </p>
+          <p>Powered by <a href="#" id="w3-css">w3.css</a></p>
+        </div>
+        <div class="col-2">
+          <h3>BLOG POSTS</h3>
+          <div class="blog">
+            <div class="blog-1">
+              <img src="./img/cherries.jpg" alt="" width="60" height="60" />
+              <div>
+                <h3>Lorem</h3>
+                <p>Sed mattis nunc</p>
+              </div>
+            </div>
+            <div class="blog-2">
+              <img src="./img/cherries.jpg" alt="" width="60" height="60" />
+              <div>
+                <h3>Lorem</h3>
+                <p>Sed mattis nunc</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-3">
+          <h3>POPULAR TAGS</h3>
+          <p>
+            <span class="tag">Travel</span>
+            <span class="tag">lorem</span>
+            <span class="tag">lorem</span>
+            <span class="tag">lorem</span>
+            <span class="tag">lorem</span>
+            <span class="tag">lorem</span>
+            <span class="tag">lorem</span>
+            <span class="tag">lorem</span>
+            <span class="tag">lorem</span>
+            <span class="tag">lorem</span>
+            <span class="tag">lorem</span>
+            <span class="tag">lorem</span>
+            <span class="tag">lorem</span>
+          </p>
+        </div>
+      </footer>
+    </div>
+
+    <script
+      src="https://kit.fontawesome.com/225c10b264.js"
+      crossorigin="anonymous"
+    ></script>
+    <script>
+      // javascript
+      function open_sidebar() {
+        document.getElementById("mysidebar").style.display = "block";
+      }
+      function close_sidebar() {
+        document.getElementById("mysidebar").classList.remove("animated-left");
+        document.getElementById("mysidebar").classList.add("animated-left");
+        document.getElementById("mysidebar").style.display = "none";
+      }
+    </script>
+  </body>
+</html>

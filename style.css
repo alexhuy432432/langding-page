@@ -1,0 +1,296 @@
+html {
+  box-sizing: border-box;
+}
+ 
+body {
+  margin: 0;
+}
+ 
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  font-family: "Karma", sans-serif;
+}
+ 
+.header {
+  position: fixed;
+  width: 100%;
+  z-index: 1;
+  top: 0;
+}
+.white {
+  color: black;
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+}
+ 
+.w-large {
+  font-size: 24px !important;
+}
+ 
+.padding-16 {
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+ 
+.button {
+  padding-left: 16px;
+  padding-right: 16px;
+}
+ 
+.button:hover {
+  background-color: lightgray;
+  cursor: pointer;
+}
+ 
+.main {
+  transition: margin-left 0.4s;
+}
+ 
+.content {
+  margin-left: auto;
+  margin-right: auto;
+}
+ 
+.padding {
+  padding: 8px 16px !important;
+}
+ 
+.row-img {
+  max-width: 100%;
+}
+ 
+.food-1,
+.food-2,
+.food-3,
+.food-4,
+.food-5,
+.food-6,
+.food-7,
+.food-8 {
+  padding: 0 8px;
+}
+ 
+.row-title {
+  font-weight: 400;
+  margin: 10px 0;
+  font-size: 24px;
+  text-align: center;
+}
+ 
+.row-desc {
+  font-size: 14px;
+  font-weight: 400;
+}
+ 
+.pagination {
+  text-align: center;
+}
+ 
+.pagination a {
+  color: black;
+  text-decoration: none;
+  padding: 14px;
+}
+ 
+.bar-item.active {
+  background-color: black;
+  color: white;
+}
+ 
+.bar-item:hover {
+  background-color: black;
+  color: white;
+}
+ 
+.bar-item.active:hover {
+  background-color: lightgray;
+}
+ 
+hr {
+  box-sizing: content-box;
+  height: 0;
+  margin: 20px 0;
+}
+ 
+#about,
+#footer {
+  border: 0;
+  border-top: 1px solid #eee;
+  margin: 20px 0;
+}
+ 
+.about-container {
+  padding-top: 32px;
+  padding-bottom: 32px;
+  text-align: center;
+}
+ 
+.about-container img {
+  max-width: 100%;
+  height: auto;
+  vertical-align: middle;
+  border-style: none;
+}
+ 
+.about-content {
+  padding-top: 32px;
+  padding-bottom: 32px;
+}
+ 
+.about-content h4 {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+ 
+.about-content h6 {
+  font-size: 18px;
+  font-weight: 100 !important;
+  margin: 10px 0;
+  font-style: italic;
+}
+ 
+footer {
+  padding-top: 32px;
+  padding-bottom: 32px;
+}
+ 
+/* responsive */
+/*
+ 
+   @media (min-width: 601px) có nghĩa là khi màn hình có kích thước từ 601px(lớn hơn 600) thì nó sẽ lấy những css ở trong nó
+*/
+@media (min-width: 601px) {
+  .food-1,
+  .food-2,
+  .food-3,
+  .food-4,
+  .food-5,
+  .food-6,
+  .food-7,
+  .food-8 {
+    width: 24.9999%;
+  }
+ 
+  .row {
+    display: flex;
+    gap: 10px;
+  }
+ 
+  .col-1,
+  .col-2,
+  .col-3 {
+    width: 33.3333%;
+  }
+  footer {
+    display: flex;
+    justify-content: space-between;
+  }
+}
+ 
+.col-1,
+.col-2,
+.col-3 {
+  padding: 0 8px;
+}
+ 
+#w3-css {
+  color: black;
+}
+ 
+.col-1 h3,
+.col-2 h3,
+.col-3 h3 {
+  font-weight: 400;
+  font-size: 20px;
+}
+ 
+.blog-1 {
+  border-bottom: 1px solid gray;
+}
+ 
+.blog-1,
+.blog-2 {
+  display: flex;
+  justify-items: center;
+  padding: 10px;
+}
+ 
+.blog-1 h3,
+.blog-1 p,
+.blog-2 h3,
+.blog-2 p {
+  margin: 10px 10px;
+}
+ 
+.blog-1:hover,
+.blog-2:hover {
+  background: lightgray;
+}
+ 
+.col-3 span {
+  padding: 5px 8px;
+  background: gray;
+  display: inline-block;
+  color: white;
+  margin-bottom: 16px !important;
+}
+ 
+.col-3 span:first-child {
+  background-color: black;
+  font-size: 20px;
+}
+ .sidebar {
+    height: 100%;
+    background-color: white;
+    position: fixed !important;
+    top: 0;
+    overflow: auto;
+ }
+
+ .sidebar-item {
+    padding: 20px;
+    width: 100%;
+    display: block;
+    text-align: left;
+    border: none;
+    white-space: normal;
+    float: none;
+    outline: 0;
+    font-size: 30px;
+    font-weight: 300;
+    text-decoration: none;
+ }
+ .animated-left {
+    animation: animateleft 0.4s;
+ }
+ /* khai báo keyframe để sử dụng cho hiệu ứng mở sidebar từ bên trái trượt qua*/
+
+ @keyframes animateleft {
+    from{
+        left: -300px;
+        opacity: 0;
+    }
+    to{
+        left: 0;
+        opacity: 1;
+    }
+ }
+
+  @keyframes animateright {
+    from{
+        right: -300px;
+        opacity: 0;
+    }
+    to{
+        right: 0;
+        opacity: 1;
+    }
+ }
